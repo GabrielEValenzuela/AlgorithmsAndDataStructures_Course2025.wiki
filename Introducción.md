@@ -63,6 +63,9 @@ Para describir el rendimiento usamos tres notaciones fundamentales:
 
 - **Theta (Θ):** se utiliza cuando el mejor y el peor caso coinciden. Es una **cota ajustada**.
 
+![image](https://github.com/user-attachments/assets/83438064-724c-4105-8140-6ee5209d4355)
+
+
 ### Ejemplos
 
 - `O(n)` → crece a lo sumo como `n`  
@@ -70,6 +73,10 @@ Para describir el rendimiento usamos tres notaciones fundamentales:
 - `Θ(n)` → crece exactamente como `n`
 
 Si un algoritmo tiene complejidad `O(n²)`, significa que al duplicar la entrada, el número de pasos se cuadruplica.
+Esta imagen va a estar referenciada siempre, en el eje vertical esta la cantidad de operaciones mientras que en el horizontal la cantidad de elementos
+
+![image](https://github.com/user-attachments/assets/b03ba45e-baff-45ed-b226-d28e7b0b9a54)
+
 
 ---
 
